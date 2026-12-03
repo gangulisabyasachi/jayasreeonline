@@ -4,7 +4,7 @@ export default function robots(): MetadataRoute.Robots {
   const baseUrl = (
     process.env.SITE_URL ||
     process.env.NEXT_PUBLIC_APP_URL ||
-    "https://jayasreeonline.vercel.app"
+    "https://www.jayasreepublications.com"
   ).replace(/\/+$/, "");
 
   return {

@@ -32,7 +32,7 @@ loadEnv(envDefaultPath);
 const BASE_URL = (
   process.env.SITE_URL ||
   process.env.NEXT_PUBLIC_APP_URL ||
-  'https://jayasreeonline.vercel.app'
+  'https://www.jayasreepublications.com'
 ).replace(/\/+$/, '');
 
 // Scan app directory to find all static pages

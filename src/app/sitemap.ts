@@ -47,7 +47,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = (
     process.env.SITE_URL ||
     process.env.NEXT_PUBLIC_APP_URL ||
-    "https://jayasreeonline.vercel.app"
+    "https://www.jayasreepublications.com"
   ).replace(/\/+$/, "");
 
   const appDir = path.join(process.cwd(), "src", "app");
